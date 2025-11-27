@@ -1,16 +1,16 @@
 export const METADATA = {
-  creator: "Satria Bahari",
+  creator: "Deniez Pratama",
   description: "Personal website, portfolio, blog",
-  keyword: "satria, satria bahari",
+  keyword: "deniez, Deniez Pratama",
   authors: {
-    name: "Satria Bahari",
+    name: "Deniez Pratama",
     url: process.env.DOMAIN,
   },
   openGraph: {
     url: process.env.DOMAIN,
-    siteName: "Satria Bahari",
+    siteName: "Deniez Pratama",
     locale: "id-ID",
   },
-  exTitle: "| Satria Bahari",
+  exTitle: "| Deniez Pratama",
   profile: "/images/satria.jpg",
 };

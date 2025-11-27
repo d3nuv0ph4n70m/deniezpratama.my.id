@@ -2,13 +2,13 @@ import { EducationProps } from "../types/education";
 
 export const EDUCATION: EducationProps[] = [
   {
-    school: "Universitas Jambi",
-    major: "Information Systems, (S.Kom)",
-    logo: "/images/education/unja.png",
-    location: "Jambi, Indonesia 🇮🇩",
-    degree: "Bachelor's degree",
-    start_year: 2022,
-    end_year: 2026,
-    link: "https://www.unja.ac.id",
+    school: "Smk Karya Nasional Sindangwangi",
+    major: "Teknik Komputer & Jaringan",
+    logo: "/images/education/karnas.jpg",
+    location: "Majalengka, Indonesia 🇮🇩",
+    degree: "Jurusan",
+    start_year: 2025,
+    end_year: 2025,
+    link: "https://www.smkkarnasmajalengka.sch.id/",
   },
 ];
