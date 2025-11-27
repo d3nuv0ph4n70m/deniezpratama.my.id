@@ -12,5 +12,5 @@ export const METADATA = {
     locale: "id-ID",
   },
   exTitle: "| Deniez Pratama",
-  profile: "/images/satria.jpg",
+  profile: "/images/deniez.png",
 };
